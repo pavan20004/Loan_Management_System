@@ -31,3 +31,10 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Runtime & Local Artifacts ###
+*.log
+*.mv.db
+*.trace.db
+*.zip
+uploads/
