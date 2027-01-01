@@ -7,7 +7,7 @@ A full-stack Loan Management application built with a **Java 21 / Spring Boot** 
 ## Project Structure
 
 ```text
-Loan_Management_Sysytem/
+Loan_Management_System/
 ├── backend/    # Spring Boot REST API (Java 21, Spring Security, JPA, H2, JWT)
 └── frontend/   # React 19 + Vite + Tailwind CSS frontend
 ```
